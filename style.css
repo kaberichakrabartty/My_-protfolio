@@ -1,0 +1,502 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "popins", sans-serif;
+}
+.navbar{
+    
+    padding: 47px 0px;
+}
+.Home{
+    background-color: rgb(59 130 246 / .5);
+     height: 40%;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+}
+.navbar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 25px 9%;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Frank Ruhl Libre", serif;
+    align-items: center;
+    z-index: 100;
+}
+a.logo {
+    font-size: 55px;
+    font-weight: 500;
+}
+.navbar .logo{
+    font-size: 38px;
+    font-weight: 700;
+}
+.navbar ul{
+    display: flex;
+}
+.navbar ul li{
+    list-style: none;
+margin-left: 35px;
+}
+.navbar ul li a {
+    font-size: 20px;
+    font-weight: 500;
+    transition: .5s;
+      
+}
+
+nav .button-part a{
+    background:rgb(75, 75, 245);
+    padding: 10px 20px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+   font-family: "Poppins", sans-serif;
+     text-decoration: none;
+     border-radius: 10px;
+     border: 1px solid transparent;
+     transition: .4s;
+}
+nav .button-part a:hover{
+    background:rgb(112, 152, 238);
+    border-color: blue;
+    
+}
+
+.button-part{
+    width:25% ;
+    height:300px ;
+ 
+}
+.navbar ul li:hover a,
+.navbar ul li.active a{
+color:rgb(75, 75, 245);
+}
+.Home{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    padding: 60px 9% 0;
+    color: #fff;
+    gap: 50px;
+}
+.home_info .h1 {
+    font-size: 50px;
+}
+.home_info .h2{
+    font-size: 32px;
+    margin-top: -10px;
+    display: inline-block;
+   
+}
+.Home h2 span{
+    position: relative;
+    display: inline-block;
+    color: transparent;
+    -webkit-text-stroke: .7px rgb(75, 75, 245);
+    animation:display-text 16s linear infinite;
+    animation-delay: calc(-4s * var(--i));
+}
+@keyframes display-text{
+    25%,100%{
+        display: none;
+    }
+}
+.Home h2 span::before{
+    content: attr(data-text);
+    position: absolute;
+    width: 0;
+    border-right: 2px solid #fff;
+    white-space:nowrap;
+    overflow: hidden;
+    animation: fill-text 2s linear infinite;
+}
+@keyframes fill-text{
+    10%,
+    100%{
+        width: 0;
+             }
+    70%
+     {
+        width: 100%;
+    }
+}
+.p{
+    font-size: 16px;
+    margin: 10px 0 25px;
+}
+.btn_sci{
+    display: flex;
+    align-items: center;
+
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 30px;
+    background: rgb(75, 75, 245);
+    border: 2px solid rgb(75, 75, 245);
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(75, 75, 245);
+    font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    transition: .5s;
+   
+
+}
+
+
+.sci{
+    display: inline-block;
+    padding: 8px;
+    border: 2px solid rgb(75, 75, 245);
+    font-size: 20px;
+    color: rgb(75, 75, 245);
+    margin: 0 .8px;
+    transition: .5s
+}
+
+.home_info.btn_sci.sci a:hover{
+    background-color: rgb(96, 96, 243);
+    color: #1f242d;
+    box-shadow: 0 0 10px rgb(96, 96, 252);
+}
+
+.home-img .img-box {
+ position: relative;
+ width: 32vw;
+ height: 32vw;
+ border-radius: 50%;
+ padding: 5px;
+ display: flex;
+ align-items: top;
+ justify-content: center;
+ overflow: hidden;
+ top: 90%;
+ left: 90%;
+}
+.home-img{
+    position: absolute;
+}
+
+.home-img .img-box .img_item {
+ position: relative;
+ width: 60%;
+ height: 60%;
+ border-radius: 50%;
+ background: rgb(100, 100, 248);
+ border: -1px solid rgb(90, 90, 239);
+ display: flex;
+ justify-content: center;
+ z-index: 1;
+ overflow: hidden;
+ 
+}
+p{
+    font-size: 22px;
+    font-weight: 400;
+     font-family: "Poppins", sans-serif;
+     color: #fdfdfd;
+     width: 531px;
+     padding-bottom: 78px;
+}
+
+.home-img .img-box ::before{
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: conic-gradient(transparent ,  transparent, rgba(106, 160, 247, 0.5));
+    transform: rotate(0deg);
+    animation: rotate-border 9s linear infinite;
+}
+@keyframes rotate-border{
+    100%{
+        transform: rotate(360deg);
+       
+    }
+}
+li:after{
+  width: 0;
+  height: 2px;
+  background-color: #fff;
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  content: "";
+  transition: .5s;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    column-gap: 40px;
+   justify-content: center;
+         cursor: pointer;
+    
+}
+li{
+      
+      position: relative;
+}
+li:hover::after{
+    width: 80%;
+     
+}
+h1{
+    font-size: 250%;
+}
+
+/* =============================
+        Collection part start
+=============================== */
+.collection{
+    margin-top: 217px;
+    margin-bottom: 188px;
+
+}
+
+.collection h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: black;
+    text-align: center;
+    margin-bottom: 106px;
+}
+.collection .box{
+    justify-content: space-evenly;
+   display: flex;
+
+}
+.collection .card{
+    width: 699px;
+    height: 490px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.collection .card .overly{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transition: .4s;
+
+}
+
+.collection .card:hover .overly{
+    top: 0%;
+
+}
+
+.collection .card .overly .card-button{
+    background: rgba(255, 255, 255, 0.76);
+    padding: 9px 108px;
+    margin-top: 300px;
+    margin-left: 18px;
+    display: inline-block;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: black;
+    text-decoration: none;
+
+}
+h3,h4{
+  text-align: center;
+}
+h4{
+justify-content: space-between;
+}
+/* =============================
+        Collection part end
+=============================== */
+.recognize
+{
+    background-color: rgb(216, 215, 215);
+     height: 2%;
+
+     
+}
+.recognize .box{
+    display: flex;
+}
+.recognize h1{
+text-align: center;
+color: #ffffff;
+
+}
+.part{
+    justify-content:space-evenly;
+    align-items: center;
+}
+
+.product {
+    background: rgb(153, 162, 248);
+    padding-top: 36px;
+    padding-bottom: 191px;
+   }
+  .product .left-part{
+    width: 38%;
+  }
+   .product h2{
+    font-size: 64px;
+    font-weight: 700;
+     font-family: "Frank Ruhl Libre", serif;
+     color: #fff;
+     padding-bottom: 43px;
+  }
+  .product p{
+    font-size: 24px;
+    font-weight: 600;
+     font-family: "Frank Ruhl Libre", serif;
+     color: #fff;
+     width: 437px;
+     padding-bottom: 40px;
+  }
+.common-button {
+    background: #000;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    padding: 25px 91px;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: .4s;
+}
+.common-button:hover{
+    background: transparent;
+    border-color: black;
+    color: black;
+}
+
+.burger{
+  
+}
+
+
+
+.fashion {
+    padding-bottom: 300px;
+}
+
+.fashion .box{
+    align-items: center;
+    position: relative;
+}
+.fashion .left-part{
+   
+    width: 50%;
+   
+   
+}
+
+.fashion .right-part{
+    width: 50%;
+    margin-left: 40px;
+   
+}
+.fashion .right-part h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: #000;
+    font-family: "Frank Ruhl Libre", serif;
+    width: 436px;
+    padding-bottom: 64px;
+}
+.fashion .right-part p{
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+     font-family: "Poppins", sans-serif;
+    width: 443px;
+  
+}
+.fashion .reviwo-box{
+    width: 874px;
+    padding: 70px 0px;
+    background:  linear-gradient(149deg, #DC02CE 0%, #7C3FF2 70.83%, #5C53FE 100%);
+    position: absolute;
+    bottom: 311px;
+    right: -226px;
+   
+    border-radius: 20px;
+    display: flex;
+    
+   
+   
+   
+}
+.fashion .reviwo-box .child-box{
+    border-right: 2px solid rgb(80, 79, 79);
+    padding-right: 70px;
+}
+.fashion .reviwo-box h3{
+    font-size: 64px;
+    font-weight: 700;
+    color: #000;
+     font-family: "Podkova", serif;
+}
+.fashion .reviwo-box p{
+    font-size: 28px;
+    font-weight: 500;
+    color: #000;
+    font-family: "Poppins", sans-serif;
+}
+ h4{
+    color: #fff;
+    font-size: 42px;
+    font-weight: 100;
+ }
+
+ /* Responsive design start */
+
+@media (min-width:320px) and (max-width:575px){
+    h1 {
+	font-size: 28px ;
+	
+}
+p {
+	width: auto;
+	
+}
+
+}
+@media (min-width:576px) and (max-width:767px){
+    h1 {
+	font-size: 38px ;
+	
+}
+p {
+	width: auto;
+	
+}
+
+}
+@media (min-width:768px) and (max-width:991px){
+
+    section{
+        background: red;
+    }
+    h1 {
+	font-size: 45px ;
+	
+}
+p {
+	width: auto;
+	
+}
+
+}
